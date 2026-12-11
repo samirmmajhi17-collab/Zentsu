@@ -1,0 +1,4 @@
+semester: I
+Section: A
+Name = Samir Majhi
+git knowledge = A,B,C,D
